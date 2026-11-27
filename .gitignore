@@ -26,3 +26,5 @@ jobs/
 methods/baselines/rf.py
 methods/baselines/rfw.py
 
+
+!datasets/raw/**/preprocess.ipynb
